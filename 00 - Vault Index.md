@@ -36,6 +36,10 @@ Every folder has a `00 - README.md` that lists the files inside it.
 - [[10 - Wireless/00 - README|Wireless]] - WiFi, BLE, RFID
 - [[11 - Shells Transfer Hashes/00 - README|Shells / Transfer / Hashes]] - reverse shells, file transfer, hashcat IDs
 
+## Topic hubs
+
+- [[13 - Active Directory/00 - README|Active Directory]] - dedicated hub indexing every AD note by attack stage
+
 ## Attack maps (cross-phase MOCs)
 
 Phase-ordered technique maps that stitch notes across folders into a single kill chain.

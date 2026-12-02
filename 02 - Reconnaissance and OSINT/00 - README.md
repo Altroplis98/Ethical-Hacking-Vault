@@ -60,7 +60,14 @@ Passive (no packets to target) and active (light interaction) information gather
 - [[35 - GCPBucketBrute]]
 - [[36 - MicroBurst Azure]]
 
+### Workflow & checklists (how-to)
+- [[37 - External Recon Playbook (How-To)]] — phased step-by-step for an external pentest
+- [[38 - External Recon Checklists]] — copy-paste tick-box checklists
+
 ## Methodology
+
+> [!tip] Full playbook
+> The quick list below is the summary. For the detailed phased process (with OPSEC, tool links, and handoff), use [[37 - External Recon Playbook (How-To)]] and [[38 - External Recon Checklists]].
 
 ```text
 1. Confirm scope (domain list, IP ranges)

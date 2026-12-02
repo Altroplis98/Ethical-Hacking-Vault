@@ -30,6 +30,9 @@ Use hashid -j to decode hashes
 ### Network credential attacks
 - [[11 - Responder LLMNR NBT-NS Poisoning]]
 - [[12 - ntlmrelayx]]
+- [[12.1 - Wireshark]]
+- [[12.2 - PCredz]]
+- [[12.3 - Looting Credentials from Shares]]
 - [[13 - Impacket Suite Overview]]
 - [[14 - secretsdump]]
 

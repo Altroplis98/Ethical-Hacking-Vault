@@ -202,6 +202,11 @@
   },
   "active": "1dfc47f28d8f2916",
   "lastOpenFiles": [
+    "09 - Service Cheatsheets/04 - SMTP (25 465 587).md.tmp.50468.797d927a076e",
+    "09 - Service Cheatsheets/01 - FTP (21).md.tmp.50468.6d5364e91eec",
+    "06 - Gaining Access/00 - README.md.tmp.50468.2e8a16178a54",
+    "02 - Reconnaissance and OSINT/00 - README.md.tmp.50468.e587760b7743",
+    "00 - Vault Index.md.tmp.50468.5c8125bb3ea6",
     "03 - Scanning/16 - WhatWeb.md",
     "12 - HTB Workflows/10 - Web-Heavy Box Pattern.md",
     "12 - HTB Workflows/01 - When You See X Do Y.md",
@@ -227,16 +232,11 @@
     "07 - Post-Exploitation/Windows/34 - psexec wmiexec smbexec atexec.md",
     "07 - Post-Exploitation/Windows/33 - SAM SYSTEM NTDS Offline.md",
     "07 - Post-Exploitation/Windows/32.5 - Windows Authentication and Credential Stores.md",
-    "07 - Post-Exploitation/Linux/00 - README.md",
     "_Archive (pre-reorg)",
     "12 - HTB Workflows/_to_delete",
     "00 - Vault Index.md.tmp.20432.61486a7dcba5",
     "07 - Post-Exploitation/Linux/00 - README.md.tmp.35988.7419dff43b98",
     "07 - Post-Exploitation/Windows/37.5 - Session Hijacking (RDP tscon).md.tmp.35988.e1352d2bf518",
-    "09 - Service Cheatsheets/13 - MSSQL (1433).md.tmp.28032.a6ac7a9b8e2e",
-    "Untitled",
-    "02 - Reconnaissance and OSINT/15 - Shodan.md.tmp.41640.7c26fe5b18f5",
-    "12 - HTB Workflows/08 - Windows Easy Pattern.md.tmp.38564.33221a22691b",
-    "06 - Gaining Access/08 - Metasploit Framework Workflow.md.tmp.38564.f72556383272"
+    "09 - Service Cheatsheets/13 - MSSQL (1433).md.tmp.28032.a6ac7a9b8e2e"
   ]
 }
