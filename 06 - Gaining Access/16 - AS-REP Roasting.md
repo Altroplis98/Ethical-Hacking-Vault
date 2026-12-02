@@ -97,4 +97,4 @@ kerbrute userenum -d corp.local --dc <dc-ip> \
 ## See also
 
 - [[15 - Kerberoasting]]
-- [[../04 - Enumeration/12 - kerbrute]]
+- [[../13 - Active Directory/12 - kerbrute]]

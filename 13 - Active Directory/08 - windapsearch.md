@@ -7,7 +7,7 @@ phase: 3
 
 Python-based LDAP enumeration tool with pre-built queries for common AD objects. Friendlier than raw ldapsearch.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Install
 

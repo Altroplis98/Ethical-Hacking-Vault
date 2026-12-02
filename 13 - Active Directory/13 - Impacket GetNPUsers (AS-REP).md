@@ -7,7 +7,7 @@ phase: 3
 
 Find AD users with Kerberos pre-authentication disabled and retrieve their AS-REP hashes for offline cracking.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Usage
 

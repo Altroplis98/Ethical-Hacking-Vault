@@ -173,3 +173,4 @@ nxc ldap <ip> -u user -p pass -M get-network # subnets / DNS
 
 - [[05 - Password Spraying Strategy]] - the right way to attack many users
 - [[13 - Impacket Suite Overview]] - what to do after nxc
+- [[07 - Post-Exploitation/Windows/33 - SAM SYSTEM NTDS Offline]] - what `--sam`/`--lsa`/`--ntds` hand you, and offline parsing

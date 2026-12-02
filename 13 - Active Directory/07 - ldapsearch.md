@@ -7,7 +7,7 @@ phase: 3
 
 Command-line LDAP client. Query Active Directory or any LDAP directory for users, groups, computers, GPOs, and more.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Basic queries
 

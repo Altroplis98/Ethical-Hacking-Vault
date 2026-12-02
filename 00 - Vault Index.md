@@ -36,6 +36,15 @@ Every folder has a `00 - README.md` that lists the files inside it.
 - [[10 - Wireless/00 - README|Wireless]] - WiFi, BLE, RFID
 - [[11 - Shells Transfer Hashes/00 - README|Shells / Transfer / Hashes]] - reverse shells, file transfer, hashcat IDs
 
+## Attack maps (cross-phase MOCs)
+
+Phase-ordered technique maps that stitch notes across folders into a single kill chain.
+
+- [[Web Application Attack Map]] - HTTP(S) targets, OWASP bug classes → shell
+- [[Active Directory Attack Map]] - zero creds → Domain Admin → persistence
+- [[Windows Attack Map]] - local Windows host + AD combined
+- [[Linux Attack Map]] - Linux targets end to end
+
 ## Workflow library
 
 - [[12 - HTB Workflows/00 - README|HTB / Lab Workflows]] - **start here when stuck on a box**

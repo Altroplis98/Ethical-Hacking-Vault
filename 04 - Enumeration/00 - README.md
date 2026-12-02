@@ -4,7 +4,7 @@ phase: 3
 ---
 # 04 - Enumeration
 
-Active interrogation of identified services - users, shares, banners, versions, AD objects.
+Active interrogation of identified services - users, shares, banners, versions. **Tool references** live here; **service playbooks** (port-by-port) live in [[09 - Service Cheatsheets/00 - README|09 - Service Cheatsheets]]; **AD tooling** moved to [[13 - Active Directory/00 - README|13 - Active Directory]].
 
 [[00 - Vault Index|Home]] · Prev: [[03 - Scanning/00 - README|Scanning]] · Next: [[05 - Vulnerability Analysis/00 - README|Vuln Analysis]]
 
@@ -17,18 +17,6 @@ Active interrogation of identified services - users, shares, banners, versions, 
 - [[04 - rpcclient]]
 - [[05 - NetExec (nxc)]]
 - [[06 - nmap SMB Scripts]]
-
-### LDAP / AD
-- [[07 - ldapsearch]]
-- [[08 - windapsearch]]
-- [[09 - BloodHound]]
-- [[10 - SharpHound]]
-- [[11 - bloodhound-python]]
-
-### Kerberos
-- [[12 - kerbrute]]
-- [[13 - Impacket GetNPUsers (AS-REP)]]
-- [[14 - Impacket GetUserSPNs (Kerberoast)]]
 
 ### SNMP
 - [[15 - onesixtyone]]
@@ -55,15 +43,9 @@ Active interrogation of identified services - users, shares, banners, versions, 
 - [[30 - Droopescan]]
 - [[31 - Nikto]]
 
-### File services
-- [[32 - NFS Enumeration]]
-
-### Databases
-- [[33 - MSSQL Enumeration]]
-- [[34 - MySQL Enumeration]]
-- [[35 - PostgreSQL Enumeration]]
-- [[36 - Redis Enumeration]]
-- [[37 - MongoDB Enumeration]]
+### Moved / consolidated
+- **LDAP, Kerberos & AD tools** → [[13 - Active Directory/00 - README|13 - Active Directory]] (ldapsearch, windapsearch, BloodHound, SharpHound, bloodhound-python, kerbrute, GetNPUsers, GetUserSPNs)
+- **Database & file-service enumeration** → folded into the service hubs in [[09 - Service Cheatsheets/00 - README|09 - Service Cheatsheets]] (MSSQL, PostgreSQL, MongoDB, NFS)
 
 ## Triage checklist - what to enumerate based on what's open
 
@@ -74,17 +56,17 @@ Active interrogation of identified services - users, shares, banners, versions, 
 | 25 | [[22 - smtp-user-enum]], VRFY/EXPN |
 | 53 | [[18 - dnsenum]], zone transfer |
 | 80/443 | dir brute, vhosts, [[31 - Nikto]], [[28 - WPScan]] |
-| 110/143 | [[09 - Service Cheatsheets/06 - POP3 (110)\|POP3]] / [[09 - Service Cheatsheets/07 - IMAP (143 993)\|IMAP]] |
+| 110/143 | [[09 - Service Cheatsheets/07 - POP3 (110)\|POP3]] / [[09 - Service Cheatsheets/08 - IMAP (143 993)\|IMAP]] |
 | 139/445 | [[01 - enum4linux and enum4linux-ng]], [[05 - NetExec (nxc)]] |
 | 161 | [[16 - snmpwalk]] |
-| 389/636 | [[07 - ldapsearch]], [[09 - BloodHound]] |
-| 1433 | [[33 - MSSQL Enumeration]] |
-| 1521 | Oracle TNS, `odat` |
-| 2049 | [[32 - NFS Enumeration]] |
-| 3306 | [[34 - MySQL Enumeration]] |
-| 3389 | RDP fingerprint, NLA check |
-| 5985 | WinRM - test creds with [[05 - NetExec (nxc)]] |
-| 6379 | [[36 - Redis Enumeration]] - often unauth |
+| 389/636 | [[13 - Active Directory/07 - ldapsearch\|ldapsearch]], [[13 - Active Directory/09 - BloodHound\|BloodHound]] |
+| 1433 | [[09 - Service Cheatsheets/13 - MSSQL (1433)\|MSSQL]] |
+| 1521 | [[09 - Service Cheatsheets/14 - Oracle TNS (1521)\|Oracle TNS]], `odat` |
+| 2049 | [[09 - Service Cheatsheets/15 - NFS (2049)\|NFS]] |
+| 3306 | [[09 - Service Cheatsheets/16 - MySQL MariaDB (3306)\|MySQL]] |
+| 3389 | [[09 - Service Cheatsheets/17 - RDP (3389)\|RDP]] - NLA check |
+| 5985 | [[09 - Service Cheatsheets/20 - WinRM (5985 5986)\|WinRM]] - test creds with [[05 - NetExec (nxc)]] |
+| 6379 | [[09 - Service Cheatsheets/21 - Redis (6379)\|Redis]] - often unauth |
 
 > [!tip] Don't skip "boring" ports
 > 161 (SNMP) and 2049 (NFS) regularly hand you usernames or files for free. Enumerate them every time.

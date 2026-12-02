@@ -41,7 +41,7 @@ Is it Linux? What flavor and role?
 - [[09 - Service Cheatsheets/23 - MongoDB (27017)]] — no-auth on older
 - [[09 - Service Cheatsheets/29 - Container APIs (Docker Kubernetes)]] — Docker 2375, K8s 6443/10250
 - [[04 - Enumeration/15 - onesixtyone]] / [[04 - Enumeration/16 - snmpwalk]] — SNMP on Linux servers
-- [[04 - Enumeration/32 - NFS Enumeration]] — exports, mount, write tests
+- [[09 - Service Cheatsheets/15 - NFS (2049)]] — exports, mount, write tests
 - [[04 - Enumeration/22 - smtp-user-enum]] — VRFY/EXPN on Postfix/Exim
 
 ## Phase 3 — Initial Access (foothold)
@@ -79,10 +79,10 @@ Is it Linux? What flavor and role?
 - [[09 - Service Cheatsheets/21 - Redis (6379)]] — SSH key inject / webroot shell
 - [[09 - Service Cheatsheets/18 - PostgreSQL (5432)]] — `COPY ... PROGRAM` for RCE
 - [[09 - Service Cheatsheets/16 - MySQL MariaDB (3306)]] — UDF / INTO OUTFILE
-- [[04 - Enumeration/34 - MySQL Enumeration]]
-- [[04 - Enumeration/35 - PostgreSQL Enumeration]]
-- [[04 - Enumeration/36 - Redis Enumeration]]
-- [[04 - Enumeration/37 - MongoDB Enumeration]]
+- [[09 - Service Cheatsheets/16 - MySQL MariaDB (3306)]]
+- [[09 - Service Cheatsheets/18 - PostgreSQL (5432)]]
+- [[09 - Service Cheatsheets/21 - Redis (6379)]]
+- [[09 - Service Cheatsheets/23 - MongoDB (27017)]]
 
 ### NFS / file-share path
 

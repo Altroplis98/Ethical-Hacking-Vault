@@ -21,6 +21,7 @@ xfreerdp /u:user /p:'pass' /v:<target> /size:1920x1080
 
 ```bash
 xfreerdp /u:user /d:corp.local /p:'pass' /v:<target>
+
 # or:
 xfreerdp /u:'corp.local\user' /p:'pass' /v:<target>
 ```

@@ -185,8 +185,8 @@ Cred = Kerberos ticket?
 Cred = cleartext password?
 ├── Try SSH everywhere                → key + password reuse is rampant
 ├── Try SMB / WinRM / RDP             → [[04 - Enumeration/05 - NetExec (nxc)]]
-├── Try LDAP bind                     → [[04 - Enumeration/07 - ldapsearch]]
-└── BloodHound from this user         → [[04 - Enumeration/09 - BloodHound]]
+├── Try LDAP bind                     → [[13 - Active Directory/07 - ldapsearch]]
+└── BloodHound from this user         → [[13 - Active Directory/09 - BloodHound]]
 
 Cred = hash to crack?
 ├── Identify the hash                 → [[11 - Shells Transfer Hashes/26 - Hash Identification]]

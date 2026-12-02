@@ -7,7 +7,7 @@ phase: 3
 
 Python-based BloodHound collector. Runs from Linux — no domain join required. Just needs domain credentials.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Install
 

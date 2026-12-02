@@ -31,7 +31,7 @@ feroxbuster -u http://$IP
 
 ```bash
 ffuf -u http://$IP -H "Host: FUZZ.domain.com" -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -fs <default_size>
-gobuster vhost -u http://$IP -w subdomains.txt --append-domain
+gobuster vhost -u http://$IP --domain domain.com -w subdomains.txt --append-domain   # needs the base domain, see [[04 - Enumeration/24 - Gobuster]]
 ```
 
 ## Technology fingerprinting
@@ -54,6 +54,17 @@ curl http://$IP/.git/HEAD
 curl http://$IP/.env
 ```
 
+## Source code review
+
+Don't read raw HTML line by line. Grep for what usually matters: comments, linked JS files, hidden form fields, and version or generator strings.
+
+```bash
+curl -s http://$IP | grep -n '<!--'    # HTML comments with line numbers (-s hides the progress bar)
+```
+
+> [!tip]
+> If the site uses a vhost, curl the hostname (e.g. `http://target.htb`), not the IP, or you may get the default site's source instead.
+
 ## CMS-specific
 
 ```bash
@@ -68,3 +79,14 @@ droopescan scan drupal -u http://$IP  # Drupal
 nikto -h http://$IP
 nuclei -u http://$IP -s critical,high
 ```
+
+## Tools
+
+- [[04 - Enumeration/24 - Gobuster|Gobuster]] — dir / dns / vhost brute
+- [[04 - Enumeration/25 - ffuf|ffuf]] — fast fuzzing (params, vhosts, dirs)
+- [[04 - Enumeration/26 - Feroxbuster|Feroxbuster]] — recursive content discovery
+- [[04 - Enumeration/27 - dirsearch|dirsearch]] — directory brute
+- [[04 - Enumeration/28 - WPScan|WPScan]] — WordPress
+- [[04 - Enumeration/29 - JoomScan|JoomScan]] — Joomla
+- [[04 - Enumeration/30 - Droopescan|Droopescan]] — Drupal
+- [[04 - Enumeration/31 - Nikto|Nikto]] — misconfig / known-vuln scan

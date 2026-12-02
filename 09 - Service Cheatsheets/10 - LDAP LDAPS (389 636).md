@@ -39,4 +39,4 @@ windapsearch -d corp.local -u user@corp.local -p 'pass' --dc-ip $IP -DA  # Domai
 nxc ldap $IP -u user -p 'pass' --users
 ```
 
-> Full details: [[04 - Enumeration/07 - ldapsearch|ldapsearch]], [[04 - Enumeration/08 - windapsearch|windapsearch]]
+> Full details: [[13 - Active Directory/07 - ldapsearch|ldapsearch]], [[13 - Active Directory/08 - windapsearch|windapsearch]]

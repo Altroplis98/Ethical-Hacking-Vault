@@ -7,7 +7,7 @@ phase: 3
 
 Fast Kerberos user enumeration and password brute-forcing. Uses Kerberos pre-authentication to validate usernames without triggering traditional logon events.
 
-[[04 - Enumeration/00 - README|Folder index]]
+[[13 - Active Directory/00 - README|Folder index]]
 
 ## Install
 

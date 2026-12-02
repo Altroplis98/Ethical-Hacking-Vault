@@ -86,4 +86,11 @@ Covered in depth elsewhere — port 88 is the protocol; the attacks are in:
 
 - [[10 - LDAP LDAPS (389 636)]] — companion port; this is where most enum actually happens
 - [[11 - SMB (445 139)]] — companion port; lateral movement vector
-- [[../04 - Enumeration/09 - BloodHound]] — automated AD graphing
+- [[../13 - Active Directory/09 - BloodHound]] — automated AD graphing
+
+## Tools
+
+- [[13 - Active Directory/12 - kerbrute|kerbrute]] — pre-auth user validation + safe spray
+- [[13 - Active Directory/13 - Impacket GetNPUsers (AS-REP)|GetNPUsers]] — AS-REP roasting
+- [[13 - Active Directory/14 - Impacket GetUserSPNs (Kerberoast)|GetUserSPNs]] — Kerberoasting
+- [[04 - Enumeration/05 - NetExec (nxc)|nxc]] — multi-protocol spray

@@ -41,9 +41,9 @@ What kind of Windows machine am I looking at?
 - [[04 - Enumeration/04 - rpcclient]] — null session → enumdomusers, querydispinfo
 - [[04 - Enumeration/05 - NetExec (nxc)]] — multi-protocol enum/spray (replaces CME)
 - [[04 - Enumeration/06 - nmap SMB Scripts]] — smb-os-discovery, smb-vuln-*, smb2-security-mode
-- [[04 - Enumeration/07 - ldapsearch]] — manual LDAP queries (anon + auth)
-- [[04 - Enumeration/08 - windapsearch]] — automated AD enum from one cred
-- [[04 - Enumeration/12 - kerbrute]] — pre-auth username validation, password spray
+- [[13 - Active Directory/07 - ldapsearch]] — manual LDAP queries (anon + auth)
+- [[13 - Active Directory/08 - windapsearch]] — automated AD enum from one cred
+- [[13 - Active Directory/12 - kerbrute]] — pre-auth username validation, password spray
 
 ## Phase 3 — Initial Access (foothold)
 
@@ -61,9 +61,9 @@ What kind of Windows machine am I looking at?
 - [[06 - Gaining Access/14 - Impacket GetUserSPNs (Kerberoast)]] — Impacket execution
 - [[06 - Gaining Access/04 - NetExec Password Attacks]] — spray a cred set across the network
 - [[06 - Gaining Access/05 - Password Spraying Strategy]] — lockout-safe spray plan
-- [[04 - Enumeration/09 - BloodHound]] — graph the AD attack path from your foothold cred
-- [[04 - Enumeration/10 - SharpHound]] — collector (Windows)
-- [[04 - Enumeration/11 - bloodhound-python]] — collector (Linux/remote)
+- [[13 - Active Directory/09 - BloodHound]] — graph the AD attack path from your foothold cred
+- [[13 - Active Directory/10 - SharpHound]] — collector (Windows)
+- [[13 - Active Directory/11 - bloodhound-python]] — collector (Linux/remote)
 - [[05 - Vulnerability Analysis/11 - Certipy Find]] — ADCS misconfig discovery
 - [[05 - Vulnerability Analysis/12 - BloodHound Queries]] — saved Cypher queries for attack paths
 
@@ -129,7 +129,9 @@ What kind of Windows machine am I looking at?
 
 ## Phase 6 — Credential Harvest (after local admin / SYSTEM)
 
+- [[07 - Post-Exploitation/Windows/32.5 - Windows Authentication and Credential Stores]] — theory: where each secret lives + the privilege each needs
 - [[07 - Post-Exploitation/Windows/29 - Mimikatz Deep Dive]] — LSASS, SAM, DCSync, ticket dump
+- [[07 - Post-Exploitation/Windows/33.5 - LSASS Dumping]] — dump LSASS (comsvcs/procdump/nxc) → parse offline with pypykatz
 - [[07 - Post-Exploitation/Windows/30 - Rubeus Deep Dive]] — ticket request, kerberoast, ASREP
 - [[07 - Post-Exploitation/Windows/31 - SharpDPAPI]] — DPAPI-protected secrets (browser creds, RDP, vault)
 - [[07 - Post-Exploitation/Windows/32 - LaZagne]] — broad credential sweeper
